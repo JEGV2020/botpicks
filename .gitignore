@@ -1,0 +1,7 @@
+.venv/
+.env
+*.log
+*.db
+polymarket_bot.db
+__pycache__/
+*.pyc
